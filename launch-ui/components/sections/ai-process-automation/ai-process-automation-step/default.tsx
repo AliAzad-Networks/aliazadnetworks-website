@@ -80,7 +80,7 @@ export default function ProcessHorizontal({ className }: ProcessHorizontalProps)
                 </h3>
 
                 {/* Description */}
-                <p className="text-muted-foreground text-sm leading-relaxed max-w-xs px-2">
+                <p className="text-sm leading-relaxed max-w-xs px-2">
                   {step.description}
                 </p>
 

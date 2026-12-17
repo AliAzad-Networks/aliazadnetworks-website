@@ -112,7 +112,7 @@ export default function FaqSection() {
                         isOpen ? "max-h-40 mt-3" : "max-h-0"
                       )}
                     >
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-sm">
                         {faq.answer}
                       </p>
                     </div>

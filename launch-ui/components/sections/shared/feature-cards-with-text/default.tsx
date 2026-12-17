@@ -54,7 +54,7 @@ export default function FeatureCardsWithText({ className }: { className?: string
                   <div className="shrink-0">
                   </div>
                   <div className="space-y-1 flex-1">
-                    <h2 className="text-md font-semibold text-foreground sm:text-lg">
+                    <h2 className="text-md font-md text-foreground sm:text-lg">
                       {feature.title}
                     </h2>
                     <p className="text-sm">

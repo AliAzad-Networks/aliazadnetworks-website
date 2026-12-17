@@ -96,7 +96,7 @@ export default function FeatureGrid2({
                 <h3 className="text-base font-semibold text-foreground">
                   {features[0].title}
                 </h3>
-                <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                <p className="text-sm mt-2 leading-relaxed">
                   {features[0].description}
                 </p>
               </div>
@@ -112,7 +112,7 @@ export default function FeatureGrid2({
               <h3 className="text-base font-semibold text-foreground">
                 {features[1].title}
               </h3>
-              <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+              <p className="text-sm mt-2 leading-relaxed">
                 {features[1].description}
               </p>
             </div>
@@ -130,7 +130,7 @@ export default function FeatureGrid2({
               <h3 className="text-base font-semibold text-foreground">
                 {features[2].title}
               </h3>
-              <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+              <p className="text-sm mt-2 leading-relaxed">
                 {features[2].description}
               </p>
             </div>
@@ -152,7 +152,7 @@ export default function FeatureGrid2({
                 <h3 className="text-base font-semibold text-foreground">
                   {features[3].title}
                 </h3>
-                <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                <p className="text-sm mt-2 leading-relaxed">
                   {features[3].description}
                 </p>
               </div>

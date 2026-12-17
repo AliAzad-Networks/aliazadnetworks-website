@@ -21,7 +21,7 @@ import { siteConfig } from "@/config/site";
 
 const items = [
   {
-    title: "The Dawn of Innovation",
+    title: "The AI Automation ROI Calculator for Startups",
     description: "Explore the birth of groundbreaking ideas and inventions.",
 header: (
   <div className="relative w-full h-48 overflow-hidden">
@@ -30,7 +30,7 @@ header: (
 ),      icon: <UserRoundCog className="h-4 w-4 text-neutral-500" />,
   },
   {
-    title: "9 Best AI App Builders in 2026",
+    title: "Startup Automation Readiness Assessment.",
     description: "Dive into the transformative power of technology.",
 header: (
   <div className="relative w-full h-48 overflow-hidden">
@@ -48,7 +48,7 @@ header: (
 ),      icon: <Shield className="h-4 w-4 text-neutral-500" />,
   },
   {
-    title: "The Power of Communication",
+    title: "2026 India AI Adoption Report,",
     description:
       "Understand the impact of effective communication in our lives.",
 header: (

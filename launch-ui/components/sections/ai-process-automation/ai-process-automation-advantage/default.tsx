@@ -66,7 +66,7 @@ export default function FeatureCards({ className }: FeatureCardsProps) {
                   <h3 className="text-foreground mb-1">
                     {feature.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm">
                     {feature.description}
                   </p>
                 </div>
