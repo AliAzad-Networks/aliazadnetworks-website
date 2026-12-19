@@ -78,7 +78,7 @@ export default function FeatureGrid({
               </h3>
               
               {/* Description */}
-              <p className="text-muted-foreground text-sm leading-relaxed">
+              <p className="text-sm leading-relaxed">
                 {feature.description}
               </p>
             </div>

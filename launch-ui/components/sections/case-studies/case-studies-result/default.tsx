@@ -77,7 +77,7 @@ export default function FeatureCards({ className }: FeatureCardsProps) {
             
             <div className="space-y-2">
               <div className="flex items-center gap-2">
-                <p className="text-sm text-muted-foreground">We choose the right tool for your problem - not the most impressive-sounding one. Sometimes GPT-4o is overkill. Sometimes a fine-tuned BERT model is faster, cheaper, and more accurate. We always optimise for your outcome, not our demo.
+                <p className="text-sm">We choose the right tool for your problem - not the most impressive-sounding one. Sometimes GPT-4o is overkill. Sometimes a fine-tuned BERT model is faster, cheaper, and more accurate. We always optimise for your outcome, not our demo.
 
 
 </p>

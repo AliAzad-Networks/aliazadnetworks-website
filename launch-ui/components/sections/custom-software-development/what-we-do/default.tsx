@@ -82,12 +82,12 @@ export default function FeatureGrid({
               
               
               {/* Title */}
-              <h3 className="text-lg font-semibold mb-2 text-foreground">
+              <h3 className="text-lg font-md mb-2 text-foreground">
                 {feature.title}
               </h3>
               
               {/* Description */}
-              <p className="text-muted-foreground text-sm leading-relaxed">
+              <p className="text-sm leading-relaxed">
                 {feature.description}
               </p>
             </div>
