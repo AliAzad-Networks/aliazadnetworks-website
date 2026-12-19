@@ -17,12 +17,25 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "./navigation-menu";
+import {
+  Bot,
+  Banknote,
+  HeartPulse,
+  GraduationCap,
+  ShoppingCart,
+  Truck,
+  Building2,
+  Factory,
+  Landmark,
+} from "lucide-react";
 
 interface ComponentItem {
   title: string;
   href: string;
   description: string;
   isLink?: boolean;
+  icon?: ReactNode;
+
 }
 
 interface MenuItem {
@@ -78,60 +91,61 @@ export default function Navigation({
    
   ],
   components = [
-    {
-      title: "AI & Automation",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Enhanced efficiency and agility.",
-    },
-    {
-      title: "Financial Services",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Improved decision-making and risk management.",
-    },
-    {
-      title: "Healthcare & Life Sciences",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Improved patient care and operational efficiency.",
-    },
-    {
-      title: "Education & EdTech",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Personalized learning experiences.",
-    },
-    {
-      title: "E-commerce & Retail",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Shopping cart optimization, and inventory management.",
-    },
-    {
-      title: "Logistics & Supply Chain",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "AI solutions, IT operations, and SaaS innovation.",
-    },
-    {
-      title: "Real Estate & Construction",
-      href: siteConfig.page.AiProcessAutomation,
-      description: "Construction planning, and property management.",
-    },
-    {
-      title: "Manufacturing & Energy",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Energy optimization, and industrial automation.",
-    },
-    {
-      title: "Government & Public Sector",
-      href: siteConfig.page.AiProcessAutomation,
-      description:
-        "Public service delivery, and citizen engagement.",
-    },
-  ],
+  {
+    title: "AI & Automation",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Enhanced efficiency and agility.",
+    icon: <Bot className="h-5 w-5" />,
+  },
+  {
+    title: "Financial Services",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Improved decision-making and risk management.",
+    icon: <Banknote className="h-5 w-5" />,
+  },
+  {
+    title: "Healthcare & Life Sciences",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Improved patient care and operational efficiency.",
+    icon: <HeartPulse className="h-5 w-5" />,
+  },
+  {
+    title: "Education & EdTech",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Personalized learning experiences.",
+    icon: <GraduationCap className="h-5 w-5" />,
+  },
+  {
+    title: "E-commerce & Retail",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Shopping cart optimization, and inventory management.",
+    icon: <ShoppingCart className="h-5 w-5" />,
+  },
+  {
+    title: "Logistics & Supply Chain",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "AI solutions, IT operations, and SaaS innovation.",
+    icon: <Truck className="h-5 w-5" />,
+  },
+  {
+    title: "Real Estate & Construction",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Construction planning, and property management.",
+    icon: <Building2 className="h-5 w-5" />,
+  },
+  {
+    title: "Manufacturing & Energy",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Energy optimization, and industrial automation.",
+    icon: <Factory className="h-5 w-5" />,
+  },
+  {
+    title: "Government & Public Sector",
+    href: siteConfig.page.AiProcessAutomation,
+    description: "Public service delivery, and citizen engagement.",
+    icon: <Landmark className="h-5 w-5" />,
+  },
+],
   insights = [
     {
       title: "Our Team",
@@ -221,6 +235,7 @@ export default function Navigation({
                           key={component.title}
                           title={component.title}
                           href={component.href}
+                          icon={component.icon}
                         >
                           {component.description}
                         </ListItem>
@@ -255,23 +270,27 @@ function ListItem({
   className,
   title,
   children,
+  icon,
   ...props
-}: React.ComponentProps<"a"> & { title: string }) {
+}: React.ComponentProps<"a"> & { title: string; icon?: ReactNode }) {
   return (
     <li>
       <NavigationMenuLink asChild>
         <a
           data-slot="list-item"
           className={cn(
-            "hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground block space-y-1 rounded-md p-3 leading-none no-underline outline-hidden select-none",
+            "hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground block rounded-md p-3 leading-none no-underline outline-hidden select-none",
             className,
           )}
           {...props}
         >
-          <div className="text-sm leading-none font-medium">{title}</div>
-          <p className="line-clamp-2 text-sm leading-snug">
-            {children}
-          </p>
+          <div className="flex items-start gap-3">
+            {icon && <span className="shrink-0 text-black">{icon}</span>}
+            <div className="space-y-1">
+              <div className="text-sm leading-none font-medium">{title}</div>
+              <p className="line-clamp-2 text-sm leading-snug">{children}</p>
+            </div>
+          </div>
         </a>
       </NavigationMenuLink>
     </li>
