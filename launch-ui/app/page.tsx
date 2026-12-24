@@ -30,6 +30,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Logos />
+      <Stats />
       <VideoFeature />
       <Services />
       <WhoWeAre />
@@ -41,7 +42,7 @@ export default function Home() {
       <AiWorks />
       <ForStartup />
       <FeedbackButton />
-      <Stats />
+      
       <Testimonials />
       <Career />
 

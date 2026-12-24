@@ -140,7 +140,7 @@ export default function TestimonialsGrid() {
         <div className="flex justify-center md:justify-end mt-8">
           <a
             href="/testimonials"
-            className="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1"
+            className="text-primary dark:text-indigo-400 hover:underline flex items-center gap-1"
           >
             See all testimonials
             <svg

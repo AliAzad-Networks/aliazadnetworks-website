@@ -50,8 +50,8 @@ export default function Hero({
       iconRight: <ArrowRightIcon className="ml-2 size-4" />,
     },
     {
-      href: siteConfig.page.contact,
-      text: "Explore Our Services",
+      href: siteConfig.page.about,
+      text: "See What We Do",
       variant: "glow",
   
     },
@@ -70,7 +70,7 @@ export default function Hero({
           {/* Modified h1 with FlipWords */}
           <h1 className="animate-appear from-foreground to-foreground dark:to-muted-foreground relative z-10 inline-block bg-linear-to-r bg-clip-text text-3xl leading-tight text-balance drop-shadow-2xl sm:text-4xl sm:leading-tight md:text-8xl md:leading-tight">
             <span className="flex flex-wrap justify-center items-baseline gap-x-2">
-              <span>We Can Help You Reimagine Your Business Through A Innovate</span>
+              <span>Transform Your Business With AI and Custom Software Solutions</span>
               
             </span>
           </h1>

@@ -45,7 +45,7 @@ export const siteConfig = {
     templates: 7,
   },
   calendlyUrl: "https://calendly.com/aliazadnetworks/30min",
-  whatsappUrl: "https://wa.me/9636463361?text=Hi%20Aliazad%20Networks%2C%20I'm%20interested%20in%20a%20free%20consultation",
+  whatsappUrl: "https://wa.me/919636463361?text=Hi%20Aliazad%20Networks%2C%20I'm%20interested%20in%20a%20free%20consultation",
 };
 
 export type SiteConfig = typeof siteConfig;

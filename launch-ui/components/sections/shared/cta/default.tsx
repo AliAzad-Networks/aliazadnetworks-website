@@ -46,7 +46,7 @@ export default function CTA({
       icon: <Calendar className="mr-2 h-4 w-4" />,
     },
     {
-      href: siteConfig.whatsappUrl || "https://wa.me/9636463361?text=Hi%20Aliazad%20Networks%2C%20I'd%20like%20to%20know%20more%20about%20your%20services",
+      href: siteConfig.whatsappUrl || "https://wa.me/919636463361?text=Hi%20Aliazad%20Networks%2C%20I'd%20like%20to%20know%20more%20about%20your%20services",
       text: "Business Contacts",
       variant: "outline",
       icon: <WhatsAppIcon />,  // Use real WhatsApp icon
