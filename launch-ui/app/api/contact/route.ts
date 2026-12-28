@@ -17,7 +17,7 @@ function isAllowedOrigin(request: NextRequest) {
   const origin = request.headers.get("origin");
   if (!origin) return false;
   const allowed = (process.env.CONTACT_ALLOWED_ORIGINS ??
-    "https://aliazadnetworks.com,https://www.aliazadnetworks.com")
+    "https://aliazadnetworks.com,https://www.aliazadnetworks.com,https://aliazadnetworks.netlify.app")
     .split(",").map((item) => item.trim().replace(/\/$/, "")).filter(Boolean);
   return allowed.includes(origin.replace(/\/$/, ""));
 }
