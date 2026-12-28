@@ -34,7 +34,9 @@ export async function sendContactEmail(data: ContactPayload) {
   const from = requiredEnv("GMAIL_FROM_EMAIL");
   const to = requiredEnv("CONTACT_TO_EMAIL");
   const accessToken = await getAccessToken();
-  const subject = `Website enquiry: ${data.service} — ${data.company}`;
+  // Keep user-controlled values out of mail headers. Customer identity is carried
+  // in the body and Reply-To, which has been validated as a single-line address.
+  const subject = "New business enquiry from AliAzad Networks website";
   const textBody = [
     "New business enquiry from the AliAzad Networks website", "",
     `Name: ${data.name}`, `Email: ${data.email}`, `Company: ${data.company}`,
