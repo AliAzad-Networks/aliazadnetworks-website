@@ -25,8 +25,14 @@ function isAllowedOrigin(request: NextRequest) {
 
 function isRateLimited(key: string) {
   const now = Date.now();
+  // Opportunistically remove expired entries and bound memory use.
+  for (const [storedKey, entry] of attempts) {
+    if (entry.resetAt <= now) attempts.delete(storedKey);
+  }
+  if (attempts.size > 5_000) attempts.clear();
+
   const current = attempts.get(key);
-  if (!current || current.resetAt <= now) {
+  if (!current) {
     attempts.set(key, { count: 1, resetAt: now + WINDOW_MS });
     return false;
   }
@@ -40,8 +46,15 @@ export async function POST(request: NextRequest) {
   const contentLength = Number(request.headers.get("content-length") ?? 0);
   if (contentLength > MAX_BODY_BYTES) return json("Your message is too large.", 413);
 
-  const clientKey = request.headers.get("x-nf-client-connection-ip") ?? "unknown";
-  if (isRateLimited(clientKey)) return json("Too many submissions. Please wait and try again.", 429);
+  // Use hosting-provider supplied client IP headers. If unavailable, do not
+  // put every visitor into one shared "unknown" bucket; enforce a shared/WAF
+  // rate limit at the hosting layer for that deployment.
+  const clientIp =
+    request.headers.get("x-nf-client-connection-ip") ??
+    request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim();
+  if (clientIp && isRateLimited(clientIp)) {
+    return json("Too many submissions. Please wait and try again.", 429);
+  }
 
   let body: unknown;
   try {
