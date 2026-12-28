@@ -24,7 +24,7 @@ const items = [
     title: "The AI Automation ROI Calculator for Startups",
     description: "Explore the birth of groundbreaking ideas and inventions.",
 header: (
-  <div className="relative w-full h-48 overflow-hidden">
+  <div className="relative w-full h-48 overflow-hidden rounded-lg">
     <img src="https://ddi-dev.com/uploads/create-ai-software.png" alt="Description" className="w-full h-full object-cover" />
   </div>
 ),      icon: <UserRoundCog className="h-4 w-4 text-neutral-500" />,
@@ -33,7 +33,7 @@ header: (
     title: "Startup Automation Readiness Assessment.",
     description: "Dive into the transformative power of technology.",
 header: (
-  <div className="relative w-full h-48 overflow-hidden">
+  <div className="relative w-full h-48 overflow-hidden rounded-lg">
     <img src="https://www.dronahq.com/wp-content/uploads/2025/06/top_ai_app_builders-1-scaled.webp" alt="Description" className="w-full h-full object-cover" />
   </div>
 ),    icon: <BadgePercent className="h-4 w-4 text-neutral-500" />,
@@ -42,7 +42,7 @@ header: (
     title: "Artificial Intelligence Software: A New Frontier",
     description: "Discover the beauty of thoughtful and functional design.",
 header: (
-  <div className="relative w-full h-48 overflow-hidden">
+  <div className="relative w-full h-48 overflow-hidden rounded-lg">
     <img src="https://s7494.pcdn.co/coop-career-centre/files/2023/09/AI-Software-Dev-1200x628-1.jpg" alt="Description" className="w-full h-full object-cover" />
   </div>
 ),      icon: <Shield className="h-4 w-4 text-neutral-500" />,
@@ -52,7 +52,7 @@ header: (
     description:
       "Understand the impact of effective communication in our lives.",
 header: (
-  <div className="relative w-full h-48 overflow-hidden">
+  <div className="relative w-full h-48 overflow-hidden rounded-lg">
     <img src="https://media.licdn.com/dms/image/v2/D4E12AQE3dBkbf0eqVQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1696955087706?e=2147483647&v=beta&t=IWdgf0naVbzQ1YH_zE4eBGrX-VlfgJl9rDZHVsFPPEc" alt="Description" className="w-full h-full object-cover" />
   </div>
 ),      icon: <ShieldCheck className="h-4 w-4 text-neutral-500" />,
@@ -61,8 +61,8 @@ header: (
     title: "AI for Engineering: A Paradigm Shift",
     description: "Join the quest for understanding and enlightenment.",
 header: (
-  <div className="relative w-full h-48 overflow-hidden">
-    <img src="https://ai-build.com/wp-content/uploads/2026/01/Post-Tile-Sizerelease.png" alt="Description" className="w-full h-full object-cover" />
+  <div className="relative w-full h-48 overflow-hidden rounded-lg">
+    <img src="https://www.drjustus.de/images/blog/ai-agents-2026-paradigmenwechsel.webp" alt="Description" className="w-full h-full object-cover" />
   </div>
 ),      icon: <FileText className="h-4 w-4 text-neutral-500" />,
   },
