@@ -83,10 +83,10 @@ export default function Topbar({ className }: { className?: string }) {
           </nav>
 
           <Link
-            href="/contact"
+            href="/"
             className="md:hidden text-slate-300 hover:text-white transition-colors"
           >
-            Support
+            Home
           </Link>
 
           <div className="hidden lg:block h-4 w-px bg-slate-700" />

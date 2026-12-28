@@ -48,9 +48,9 @@ export default function Navbar({
   logo = <LaunchUI />,
   homeUrl = siteConfig.homeUrl,
   mobileLinks = [
-    { text: "Services", href: siteConfig.url },
-    { text: "Components", href: siteConfig.url },
-    { text: "Documentation", href: siteConfig.url },
+    { text: "Our Work", href: siteConfig.page.ourwork },
+    { text: "About AliAzad", href: siteConfig.page.about },
+    { text: "Contact Sale", href: siteConfig.page.contact },
   ],
   actions = [
     { text: "Contact Sale", href: siteConfig.page.contact, isButton: false },
@@ -121,7 +121,8 @@ export default function Navbar({
                     <span className="sr-only">Toggle navigation menu</span>
                   </Button>
                 </SheetTrigger>
-                <SheetContent side="right">
+                <SheetContent side="right" className="top-10 z-[70] pt-6">
+
                   <nav className="grid gap-6 text-lg font-medium">
                     <a
                       href={siteConfig.homeUrl}
