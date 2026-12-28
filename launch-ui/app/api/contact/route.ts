@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendContactEmail } from "@/lib/email/gmail";
 import { validateContactPayload } from "@/lib/contact/validation";
-
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
