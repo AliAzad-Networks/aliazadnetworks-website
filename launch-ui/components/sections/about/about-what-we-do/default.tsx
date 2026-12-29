@@ -61,11 +61,11 @@ export default function WhatWeDo({ className }: { className?: string }) {
                   className="w-8 h-8 rounded-full border-2 border-background"
                 />
                 <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground text-xs font-medium flex items-center justify-center border-2 border-background">
-                  50+
+                  99+
                 </div>
               </div>
               <p className="text-xs font-medium text-foreground">
-                Join 200+ satisfied clients
+                Join 100+ satisfied clients
               </p>
             </div>
           </div>

@@ -19,7 +19,7 @@ export default function Stats({
   items = [
     {
       label: "used by",
-      value: "50+",
+      value: "100+",
       suffix: "",
       description: "Projects Delivered Startups & Businesses Across India",
     },

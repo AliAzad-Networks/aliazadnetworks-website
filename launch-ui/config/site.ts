@@ -27,6 +27,8 @@ export const siteConfig = {
     blog: "/blog",
     events: "/events",
     careers: "/careers",
+    privacy: "/privacy-policy",
+    terms: "/terms"
   },
   pricing: {
     url: "/pricing",

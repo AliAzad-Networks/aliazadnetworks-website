@@ -243,7 +243,7 @@ export default function ContactHero({ className }: { className?: string }) {
                     Terms
                   </a>{" "}
                   and{" "}
-                  <a href="/privacy" className="text-primary hover:underline">
+                  <a href="/privacy-policy" className="text-primary hover:underline">
                     Privacy Policy
                   </a>
                   .
