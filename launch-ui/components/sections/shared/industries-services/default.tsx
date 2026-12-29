@@ -17,14 +17,14 @@ interface IndustryItem {
 
 const ITEMS: IndustryItem[] = [
   { label: "AI & Automation", href: "/ai-process-automation" },
-  { label: "Financial Services", href: "/industries/financial-services" },
-  { label: "Healthcare & Life Sciences", href: "/industries/healthcare" },
-  { label: "Education & EdTech", href: "/industries/education" },
-  { label: "E-commerce & Retail", href: "/industries/retail" },
-  { label: "Logistics & Supply Chain", href: "/industries/logistics" },
-  { label: "Real Estate & Construction", href: "/industries/real-estate" },
-  { label: "Manufacturing & Energy", href: "/industries/manufacturing" },
-  { label: "Government & Public Sector", href: "/industries/government" },
+  { label: "Financial Services", href: "/ai-process-automation" },
+  { label: "Healthcare & Life Sciences", href: "/ai-process-automation" },
+  { label: "Education & EdTech", href: "/ai-process-automation" },
+  { label: "E-commerce & Retail", href: "/ai-process-automation" },
+  { label: "Logistics & Supply Chain", href: "/ai-process-automation" },
+  { label: "Real Estate & Construction", href: "/ai-process-automation" },
+  { label: "Manufacturing & Energy", href: "/ai-process-automation" },
+  { label: "Government & Public Sector", href: "/ai-process-automation" },
 ];
 
 /* ------------------------------------------------------------------ */
