@@ -17,54 +17,81 @@ import {
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
-
+interface InsightItem {
+  title: string;
+  description: string;
+  href: string;
+  header: React.ReactNode;
+  icon: React.ReactNode;
+}
 
 const items = [
   {
-    title: "The AI Automation ROI Calculator for Startups",
+    title: "Building Secure AI Agents: Identity",
     description: "Explore the birth of groundbreaking ideas and inventions.",
-header: (
-  <div className="relative w-full h-48 overflow-hidden rounded-lg">
-    <img src="https://ddi-dev.com/uploads/create-ai-software.png" alt="Description" className="w-full h-full object-cover" />
-  </div>
-),      icon: <UserRoundCog className="h-4 w-4 text-neutral-500" />,
+    href: "/blog/building-secure-ai-agents-identity-permissions-tools-and-human-oversight",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/secure-ai-agents-identity-permissions.webp" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <UserRoundCog className="h-4 w-4 text-neutral-500" />,
   },
-  {
-    title: "Startup Automation Readiness Assessment.",
-    description: "Dive into the transformative power of technology.",
-header: (
-  <div className="relative w-full h-48 overflow-hidden rounded-lg">
-    <img src="https://www.dronahq.com/wp-content/uploads/2025/06/top_ai_app_builders-1-scaled.webp" alt="Description" className="w-full h-full object-cover" />
-  </div>
-),    icon: <BadgePercent className="h-4 w-4 text-neutral-500" />,
-  },
+  
   {
     title: "Artificial Intelligence Software: A New Frontier",
     description: "Discover the beauty of thoughtful and functional design.",
-header: (
-  <div className="relative w-full h-48 overflow-hidden rounded-lg">
-    <img src="https://s7494.pcdn.co/coop-career-centre/files/2023/09/AI-Software-Dev-1200x628-1.jpg" alt="Description" className="w-full h-full object-cover" />
-  </div>
-),      icon: <Shield className="h-4 w-4 text-neutral-500" />,
+    href: "/blog/artificial-intelligence-software-a-new-frontier",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/ai-software-new-frontier.jpg" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <Shield className="h-4 w-4 text-neutral-500" />,
   },
   {
     title: "2026 India AI Adoption Report,",
-    description:
-      "Understand the impact of effective communication in our lives.",
-header: (
-  <div className="relative w-full h-48 overflow-hidden rounded-lg">
-    <img src="https://media.licdn.com/dms/image/v2/D4E12AQE3dBkbf0eqVQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1696955087706?e=2147483647&v=beta&t=IWdgf0naVbzQ1YH_zE4eBGrX-VlfgJl9rDZHVsFPPEc" alt="Description" className="w-full h-full object-cover" />
-  </div>
-),      icon: <ShieldCheck className="h-4 w-4 text-neutral-500" />,
+    description: "Understand the impact of effective communication in our lives.",
+    href: "/blog/india-ai-adoption-report-2026",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/india-ai-adoption-report-2026.jpeg" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <ShieldCheck className="h-4 w-4 text-neutral-500" />,
   },
   {
     title: "AI for Engineering: A Paradigm Shift",
     description: "Join the quest for understanding and enlightenment.",
-header: (
-  <div className="relative w-full h-48 overflow-hidden rounded-lg">
-    <img src="https://www.drjustus.de/images/blog/ai-agents-2026-paradigmenwechsel.webp" alt="Description" className="w-full h-full object-cover" />
-  </div>
-),      icon: <FileText className="h-4 w-4 text-neutral-500" />,
+    href: "/blog/ai-for-engineering-paradigm-shift",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/ai-for-engineering-paradigm-shift.webp" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <FileText className="h-4 w-4 text-neutral-500" />,
+  },
+  {
+    title: "From Chatbots to Agentic Workflows",
+    description: "The Architecture Behind Intelligent Automation",
+    href: "blog/from-chatbots-to-agentic-workflows-the-architecture-behind-intelligent-automation",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/chatbots-to-agentic-workflows.webp" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <FileText className="h-4 w-4 text-neutral-500" />,
+  },
+  {
+    title: "AI Agents Are Becoming Business Systems",
+    description: "Dive into the transformative power of technology.",
+    href: "/blog/ai-agents-are-becoming-business-systems",
+    header: (
+      <div className="relative w-full h-48 overflow-hidden rounded-lg">
+        <img src="/assets/images/blog/ai-agents-business-systems.webp" alt="Description" className="w-full h-full object-cover" />
+      </div>
+    ),
+    icon: <BadgePercent className="h-4 w-4 text-neutral-500" />,
   },
 ];
 
@@ -89,6 +116,7 @@ export default function BentoGridSection({ className }: { className?: string }) 
         </div>
         <BentoGrid className="max-w-container mx-auto">
           {items.map((item, i) => (
+            <Link key={i} href={item.href} className="block">
             <BentoGridItem
               key={i}
               title={item.title}
@@ -96,6 +124,7 @@ export default function BentoGridSection({ className }: { className?: string }) 
               header={item.header}
               className={i === 3 || i === 6 ? "md:col-span-2" : ""}
             />
+            </Link>
           ))}
         </BentoGrid>
       </div>

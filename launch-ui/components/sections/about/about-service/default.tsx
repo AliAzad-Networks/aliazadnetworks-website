@@ -12,7 +12,7 @@ interface MarqueeTextProps {
 
 export default function MarqueeText({
   items = [
-    "Enterprice AI Solution",
+    "Enterprise AI solutions",
     "Startup MVPs",
     "LLM Integration",
     "RAG Systems",

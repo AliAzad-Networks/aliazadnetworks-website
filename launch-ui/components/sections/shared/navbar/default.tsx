@@ -50,10 +50,10 @@ export default function Navbar({
   mobileLinks = [
     { text: "Our Work", href: siteConfig.page.ourwork },
     { text: "About AliAzad", href: siteConfig.page.about },
-    { text: "Contact Sale", href: siteConfig.page.contact },
+    { text: "Contact Sales", href: siteConfig.page.contact },
   ],
   actions = [
-    { text: "Contact Sale", href: siteConfig.page.contact, isButton: false },
+    { text: "Contact Sales", href: siteConfig.page.contact, isButton: false },
     {
       text: "Talk to an Expert",
       href: siteConfig.url,

@@ -24,7 +24,7 @@ interface FeatureGridProps {
 
 export default function FeatureGrid({
   title = "What We Do",
-  description = "With AI embedded at every stage of the SDLC, our top 1% engineering talent is equipped to deliver 10x better software developemt process and outcomes.",
+  description = "With AI embedded at every stage of the SDLC, our top 1% engineering talent is equipped to deliver 10x better software development process and outcomes.",
   features = [
     {
       icon: <Zap className="w-6 h-6" />,

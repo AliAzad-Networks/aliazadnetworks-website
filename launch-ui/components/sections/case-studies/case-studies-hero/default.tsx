@@ -41,7 +41,7 @@ export default function HeroAlt({ className }: HeroAltProps) {
       <div className="max-w-container mx-auto px-8">
        {/* Headline */}
         <h1 className="text-3xl md:text-4xl leading-tight text-center max-w-3xl mx-auto text-foreground">
-          See How Businessess Are Scaling With AliAzad Networks
+          See How Business Are Scaling With AliAzad Networks
         </h1>
         
         {/* Description */}

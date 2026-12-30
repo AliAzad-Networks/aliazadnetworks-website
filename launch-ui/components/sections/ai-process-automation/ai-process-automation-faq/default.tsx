@@ -54,18 +54,28 @@ export default function FAQ({
       answer: (
         <>
           <p className="text-muted-foreground mb-4 max-w-[600px]">
-            We follow a milestone-based model: 15% advance after consultation 
-            and scope agreement, and 75% in middle of the project and 15% only after you review and approve 
-            the final delivery. If we fail to deliver as agreed, you get a 100% refund - 
-            no conditions. We accept UPI, bank transfer, PayPal, and Wise for international clients.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            To check our payment structure, Click Here{" "}
-            <Link href="/pricing" className="text-foreground underline">
-              Project payment structure
-            </Link>
-            .
-          </p>
+        Our payment structure is designed to provide transparency and
+        flexibility throughout the project lifecycle. Payments are
+        milestone-based, with 15% payable in advance following the
+        initial consultation and scope approval, 75% during project
+        execution, and the final 10% upon your review and approval
+        of the completed deliverables.
+      </p>
+      <p className="text-muted-foreground mb-4 max-w-[600px]">
+        We are committed to delivering according to the agreed project
+        scope. If we are unable to meet the agreed delivery commitments,
+        a 100% refund will be provided, subject to the agreed terms.
+        We accept UPI, bank transfers, PayPal, and Wise for international
+        transactions.
+      </p>
+      <p className="text-muted-foreground mb-4 max-w-[580px]">
+        For a detailed overview of our payment terms and milestones,
+        please visit{" "}
+        <Link href="/pricing" className="text-foreground underline">
+          Project Payment Structure
+        </Link>
+        .
+      </p>
         </>
       ),
     },

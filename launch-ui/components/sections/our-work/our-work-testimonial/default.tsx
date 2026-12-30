@@ -26,7 +26,7 @@ export default function TestimonialsGridAlt({ className }: { className?: string 
       text: "AliAzad Networks created custom tools for my YouTube channel that automated analytics and content scheduling. Highly recommended!",
       name: "Faizan Khan",
       role: "Mission Market",
-      company: "Youtber",
+      company: "Youtuber",
       image: "/assets/images/client/faizan.png",
       span: "single",
     },

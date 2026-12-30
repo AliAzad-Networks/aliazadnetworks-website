@@ -26,7 +26,7 @@ export default function TrustedBanner({ className }: { className?: string }) {
 
                 {/* Description */}
                 <p className="max-w-4xl mt-4">
-                  The AliAzad Networks for Startup Program - powered bu the AliAzad Networks Platform - allows startups to build and ship better AI at scale
+                  The AliAzad Networks for Startup Program - powered by the AliAzad Networks Platform - allows startups to build and ship better AI at scale
                 </p>
 
                 {/* CTA Button */}

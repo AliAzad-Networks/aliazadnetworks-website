@@ -13,10 +13,10 @@ export default function OfferGrid({ className }: { className?: string }) {
       <div className="max-w-container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-5">
           
-          {/* Large Card - AI-Drivien Process Automation */}
+          {/* Large Card - AI-Driven Process Automation */}
           <div className="col-span-1 lg:col-span-2 overflow-hidden flex flex-col justify-between row-span-1 lg:row-span-2 min-h-[380px] lg:h-full bg-gradient-to-br from-primary to-primary/80 relative">
             <div className="px-6 md:px-8 absolute bottom-6 md:bottom-8 z-20 w-full lg:w-[70%]">
-              <h4 className="text-xl font-semibold text-white">AI-Drivien Process Automation</h4>
+              <h4 className="text-xl font-semibold text-white">AI-Driven Process Automation</h4>
               <p className="text-sm mt-2 text-white/90">
                 Custom software, web apps, and IT infrastructure for startups and businesses.
               </p>
@@ -33,7 +33,7 @@ export default function OfferGrid({ className }: { className?: string }) {
             </div>
             <img
               src="https://static.vecteezy.com/system/resources/previews/059/916/666/non_2x/businessman-in-suit-holding-laptop-and-giving-thumbs-up-free-png.png"
-              alt="AI-Drivien Process Automation"
+              alt="AI-Driven Process Automation"
               className="w-[280px] md:w-[350px] absolute bottom-0 left-1/2 transform -translate-x-1/2"
               loading="lazy"
             />

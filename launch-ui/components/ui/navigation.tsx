@@ -174,7 +174,7 @@ export default function Navigation({
   logoHref = siteConfig.url,
   introItems = [
     {
-      title: "AI-Drivien Process Automation",
+      title: "AI-Driven Process Automation",
       href: siteConfig.page.AiProcessAutomation,
       description:
         "Eliminate manual work with intelligent AI systems",

@@ -24,7 +24,7 @@ export default function BannerSection({ className }: { className?: string }) {
             </h1>
             <div className="h-[3px] w-32 my-3 bg-gradient-to-l from-white/80 to-white/20 rounded-full mx-auto" />
             <p className="text-sm md:text-base text-white/90 max-w-3xl">
-              AliAzad Networks is a global shifting leader in technology transformation, powered by AI.
+              AliAzad Networks is a global leader in AI-powered technology transformation.
             </p>
             <Link
               href={siteConfig.page.ourwork}

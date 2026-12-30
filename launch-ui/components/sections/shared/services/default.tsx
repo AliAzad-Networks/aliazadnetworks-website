@@ -69,16 +69,16 @@ export default function Services({ className }: { className?: string }) {
   
   const services = [
     {
-      title: "AI-Drivien Process Automation",
+      title: "AI-Driven Process Automation",
       description: "From a simple workflow, to managing AI automation systems across your entire business, make it happen with intelligent systems",
       icon: Activity,
       href: siteConfig.page.AiProcessAutomation,
       imageSrc: "/assets/images/AI.jpg",
-      imageAlt: "AI-Drivien Process Automation"
+      imageAlt: "AI-Driven Process Automation"
     },
     {
       title: "Custom Software Development",
-      description: "Design, develop, and optimize custom software from solution architecture to core engineering to product evoution and support.",
+      description: "Design, develop, and optimize custom software from solution architecture to core engineering to product evolution and support.",
       icon: Code,
       href: siteConfig.page.CustomSoftwareDevelopment,
       imageSrc: "/assets/images/CSD.webp",

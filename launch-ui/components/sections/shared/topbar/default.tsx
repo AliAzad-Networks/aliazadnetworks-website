@@ -18,9 +18,9 @@ const QUICK_LINKS = [
 ];
 
 const AUTH_LINKS = [
-  { label: "Login", href: "/login", icon: LogIn },
-  { label: "Forgot Password", href: "/forgot-password", icon: KeyRound },
-  { label: "New User", href: "/signup", icon: UserPlus },
+  { label: "Login", href: "/login", icon: LogIn, disabled: true },
+  { label: "Forgot Password", href: "/forgot-password", icon: KeyRound, disabled: true },
+  { label: "New User", href: "/signup", icon: UserPlus, disabled: true },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -120,29 +120,42 @@ export default function Topbar({ className }: { className?: string }) {
                 )}
               />
             </button>
-
-            {loginOpen && (
-              <div
-                role="menu"
-                className="absolute right-0 top-full z-[60] mt-2 w-48 overflow-hidden rounded-lg border border-slate-700 bg-slate-900 py-1 shadow-xl ring-1 ring-black/5"
-              >
-                {AUTH_LINKS.map((item) => {
-                  const Icon = item.icon;
-                  return (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      role="menuitem"
-                      onClick={() => setLoginOpen(false)}
-                      className="flex items-center gap-2.5 px-3 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-white transition-colors"
-                    >
-                      <Icon className="h-3.5 w-3.5 opacity-70" />
-                      {item.label}
-                    </Link>
-                  );
-                })}
-              </div>
-            )}
+              {loginOpen && (
+                <div
+                  role="menu"
+                  className="absolute right-0 top-full z-[60] mt-2 w-48 overflow-hidden rounded-lg border border-slate-700 bg-slate-900 py-1 shadow-xl ring-1 ring-black/5"
+                >
+                  {AUTH_LINKS.map((item) => {
+                    const Icon = item.icon;
+                    if (item.disabled) {
+                      return (
+                        <button
+                          key={item.href}
+                          type="button"
+                          role="menuitem"
+                          aria-disabled="true"
+                          className="flex w-full items-center gap-2.5 px-3 py-2 text-left text-xs text-slate-300 cursor-default"
+                        >
+                          <Icon className="h-3.5 w-3.5 opacity-70" />
+                          {item.label}
+                        </button>
+                      );
+                    }
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setLoginOpen(false)}
+                        className="flex items-center gap-2.5 px-3 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-white transition-colors"
+                      >
+                        <Icon className="h-3.5 w-3.5 opacity-70" />
+                        {item.label}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
           </div>
         </div>
 

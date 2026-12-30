@@ -43,7 +43,7 @@ export default function FooterSection({
       title: "Services",
       links: [
         {
-          text: "AI-Drivien Process Automation",
+          text: "AI-Driven Process Automation",
           href: siteConfig.page.AiProcessAutomation,
         },
         {
@@ -70,8 +70,8 @@ export default function FooterSection({
       links: [
         { text: "Blogs & News", href: siteConfig.page.blog },
         { text: "Our Teams", href: siteConfig.page.team },
-        { text: "Our Work", href: siteConfig.page.casestudies },
-        { text: "Case Studies", href: siteConfig.page.events },
+        { text: "Our Work", href: siteConfig.page.ourwork },
+        { text: "Case Studies", href: siteConfig.page.casestudies },
       ],
     },
     {

@@ -15,8 +15,8 @@ import AiProcessAutomationTestimonials from "@/components/sections/ai-process-au
 import Cta from "@/components/sections/shared/cta/default";
 
 export const metadata = {
-  title: "AI-Drivien Process Automation | AliAzad Networks",
-  description: "Discover our AI-Drivien Process Automation and learn how AliAzad Networks delivers top-notch services to meet your business needs.",
+  title: "AI-Driven Process Automation | AliAzad Networks",
+  description: "Discover our AI-Driven Process Automation and learn how AliAzad Networks delivers top-notch services to meet your business needs.",
 };
 
 export default function AiProcessAutomationChallengesPage() {

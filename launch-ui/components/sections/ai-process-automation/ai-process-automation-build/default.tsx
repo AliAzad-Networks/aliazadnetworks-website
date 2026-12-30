@@ -22,7 +22,7 @@ interface FeatureGridProps {
 }
 
 export default function FeatureGrid({
-  title = "End-to-End AI-Drivien Process Automation for Every Stage of Growth",
+  title = "End-to-End AI-Driven Process Automation for Every Stage of Growth",
   description = "From prototype to enterprise - we cover the full stack so you never need to hire multiple vendors.",
   features = [
     {
