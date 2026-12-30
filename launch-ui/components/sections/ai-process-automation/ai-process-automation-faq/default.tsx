@@ -145,7 +145,7 @@ export default function FAQ({
               href={siteConfig.page.contact}
               className="text-black underline underline-offset-2"
             >
-              Request service
+              Talk to an Expert
             </a>
             .
           </p>

@@ -37,7 +37,7 @@ export default function Hero({
     },
     {
       href: siteConfig.page.ourwork,
-      text: "View Published Papers",
+      text: "View Portfolio",
       variant: "outline",
       icon: <CalendarCheck className="mr-2 h-4 w-4" />,
     },

@@ -104,7 +104,7 @@ export default function FAQ({
           </p>
           <p className="text-muted-foreground mb-4 max-w-[580px]">
             To get support with our tech expert, check out{" "}
-            <Link href="/pricing" className="text-foreground underline">
+            <Link href="/contact" className="text-foreground underline">
               Contact tech support
             </Link>
             .
@@ -143,7 +143,7 @@ export default function FAQ({
       answer: (
         <>
           <p className="text-muted-foreground mb-4 max-w-[580px]">
-          Getting started is simple. Just contact us via our website, email, or phone to schedule a free initial consultation.
+          Getting started is simple. Just contact us via our website, email, or whatsapp to schedule a free initial consultation.
         </p>
         <p className="text-muted-foreground mb-4 max-w-[580px]">
           We'll arrange a convenient time to discuss your business, current IT challenges, and future goals. 
@@ -157,10 +157,10 @@ export default function FAQ({
           <p className="text-muted-foreground mb-4 max-w-[580px]">
             Contact us for a free consultation. We'll discuss your needs, provide a clear proposal, and guide you every step of the way, please fill this form{" "}
             <a
-              href={siteConfig.page.contact}
+              href={siteConfig.getStartedUrl}
               className="underline underline-offset-2"
             >
-              Request service
+              Talk to an Expert
             </a>
             .
           </p>

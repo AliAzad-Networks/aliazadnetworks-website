@@ -6,7 +6,7 @@ export const siteConfig = {
     "https://tally.so/r/Nppjvj",
   ogImage: "https://aliazadnetworks.com/og.jpg",
   description:
-    "Landing page components built with React, Shadcn/ui and Tailwind that will make your website feel premium.",
+    "India's trusted project partner for Startups and Business.",
   links: {
     twitter: "https://x.com/AliAzadNetworks",
     linkedin: "https://www.linkedin.com/company/aliazad-networks/",

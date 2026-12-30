@@ -101,14 +101,17 @@ export default function ContactHero({ className }: { className?: string }) {
             </p>
 
             {/* Contact info */}
-            <div className="space-y-3 text-sm text-neutral-700">
-              <p>
-                <span className="font-semibold text-neutral-950">Email</span> · connect@aliazadnetworks.com
-              </p>
-              <p>
-                <span className="font-semibold text-neutral-950">Enquiries</span> · Software engineering,
-                AI automation and digital transformation
-              </p>
+            <div className="space-y-4 text-sm text-neutral-700">
+              <div>
+                <p className="font-semibold text-neutral-950">Email</p>
+                <p>connect@aliazadnetworks.com</p>
+              </div>
+              <div>
+                <p className="font-semibold text-neutral-950">Office</p>
+                <p>Stage 1, Indiranagar, Bengaluru, Karnataka 560038, India</p>
+              </div>
+              <div>
+              </div>
             </div>
           </div>
 

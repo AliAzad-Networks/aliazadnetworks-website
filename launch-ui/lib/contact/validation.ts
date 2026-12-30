@@ -26,3 +26,28 @@ export function validateContactPayload(input: unknown):
   if (data.message.length < 20) return { ok: false, message: "Please provide more detail (at least 20 characters)." };
   return { ok: true, data };
 }
+
+export type FeedbackPayload = {
+  email: string;
+  message: string;
+};
+
+export function validateFeedbackPayload(input: unknown):
+  | { ok: true; data: FeedbackPayload }
+  | { ok: false; message: string } {
+  if (!input || typeof input !== "object")
+    return { ok: false, message: "Please provide valid feedback details." };
+
+  const value = input as Record<string, unknown>;
+  const data: FeedbackPayload = {
+    email: clean(value.email, 254).toLowerCase(),
+    message: clean(value.message, 5000),
+  };
+
+  if (!emailPattern.test(data.email) || /[\r\n]/.test(data.email))
+    return { ok: false, message: "Please enter a valid email address." };
+  if (data.message.length < 10)
+    return { ok: false, message: "Please provide at least 10 characters of feedback." };
+
+  return { ok: true, data };
+}

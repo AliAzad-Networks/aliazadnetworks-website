@@ -55,7 +55,7 @@ export default function IndustriesServices({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {ITEMS.map((item, index) => (
               <Link
-                key={item.href}
+                key={`${item.href}-${index}`}
                 href={item.href}
                 className={cn(
                   "group flex items-center justify-between gap-4 px-2 sm:px-6 py-5 md:py-6",

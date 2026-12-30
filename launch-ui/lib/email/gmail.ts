@@ -68,3 +68,44 @@ export async function sendContactEmail(data: ContactPayload) {
   });
   if (!response.ok) throw new Error(`Gmail API failed (${response.status}): ${(await response.text()).slice(0, 250)}`);
 }
+
+
+import type { FeedbackPayload } from "@/lib/contact/validation";
+
+export async function sendFeedbackEmail(data: FeedbackPayload) {
+  const from = requiredEnv("GMAIL_FROM_EMAIL");
+  const to = requiredEnv("CONTACT_TO_EMAIL");
+  const accessToken = await getAccessToken();
+
+  const subject = "New feedback from AliAzad Networks website";
+  const textBody = [
+    "New feedback from the AliAzad Networks website", "",
+    `Email: ${data.email}`, "",
+    "Feedback:", data.message,
+  ].join("\n");
+
+  const htmlBody = `<!doctype html><html><body style="font-family:Arial,sans-serif;color:#171717;line-height:1.6">
+    <h2>New feedback</h2><p>Submitted through the AliAzad Networks website.</p>
+    <p><b>Email:</b> ${escapeHtml(data.email)}</p>
+    <h3>Feedback</h3><p>${escapeHtml(data.message).replace(/\n/g, "<br>")}</p>
+    </body></html>`;
+
+  const boundary = `aliazad_${crypto.randomUUID().replace(/-/g, "")}`;
+  const mime = [
+    `From: AliAzad Networks <${from}>`, `To: ${to}`, `Reply-To: ${data.email}`,
+    `Subject: ${subject}`, "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${boundary}"`, "",
+    `--${boundary}`, 'Content-Type: text/plain; charset="UTF-8"',
+    "Content-Transfer-Encoding: 8bit", "", textBody,
+    `--${boundary}`, 'Content-Type: text/html; charset="UTF-8"',
+    "Content-Transfer-Encoding: 8bit", "", htmlBody, `--${boundary}--`,
+  ].join("\r\n");
+
+  const response = await fetch("https://gmail.googleapis.com/gmail/v1/users/me/messages/send", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ raw: base64Url(mime) }),
+    cache: "no-store",
+  });
+  if (!response.ok) throw new Error(`Gmail API failed (${response.status}): ${(await response.text()).slice(0, 250)}`);
+}

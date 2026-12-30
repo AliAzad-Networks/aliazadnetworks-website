@@ -137,7 +137,7 @@ export default function FooterSection({
                   className="mt-2 w-full sm:w-auto"
                   size="default"
                 >
-                  <a href="https://tally.so/r/Nppjvj">Request service</a>
+                  <a href="https://tally.so/r/Nppjvj">Talk to an Expert</a>
                 </Button>
               </div>
             </FooterColumn>

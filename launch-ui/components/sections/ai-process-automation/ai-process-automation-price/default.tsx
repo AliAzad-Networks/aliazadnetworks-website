@@ -40,7 +40,7 @@ export default function Pricing({
     {
       name: "Growth Automation",
       icon: <Layout className="size-4" />,
-      description: "Large businesses and enterprise operations",
+      description: "Scaling companies and operational teams",
       cta: {
         variant: "default",
         label: "Request Strategy Call",
@@ -60,7 +60,7 @@ export default function Pricing({
     {
       name: "Enterprise Automation",
       icon: <Cpu className="size-4" />,
-      description: "Scaling companies and operational teams",
+      description: "Large businesses and enterprise operations",
       cta: {
         variant: "default",
         label: "Contact Sales",
