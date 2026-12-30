@@ -28,61 +28,23 @@ export default function Portfolio() {
     imageSrc: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop",
     description: "Developed an AI system that analyzes medical images to detect early signs of diseases with 94% accuracy.",
   },
+ 
   {
     id: "2",
-    title: "Smart IoT Based Agriculture Monitoring",
-    category: "AI-Driven Process Automation",
-    imageSrc: "https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=800&auto=format&fit=crop",
-    description: "IoT system that monitors soil moisture, temperature, and humidity to optimize crop irrigation automatically.",
-  },
-  {
-    id: "3",
-    title: "Secure Blockchain-Based E-Voting System",
-    category: "AI-Driven Process Automation",
-    imageSrc: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&auto=format&fit=crop",
-    description: "Secure and transparent voting platform using blockchain technology to prevent fraud and ensure anonymity.",
-  },
-
-  // Startup Tech Projects (2)
-  {
-    id: "4",
-    title: "EdTech Platform for Competitive Exams",
-    category: "AI-Driven Process Automation",
-    imageSrc: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&auto=format&fit=crop",
-    description: "Complete learning platform with live classes, mock tests, and performance analytics for competitive exam preparation.",
-  },
-  {
-    id: "5",
-    title: "AI-Powered Hiring Recruitment SaaS",
-    category: "AI-Driven Process Automation",
-    imageSrc: "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=800&auto=format&fit=crop",
-    description: "AI platform that screens resumes, conducts initial interviews, and ranks candidates based on job requirements.",
-  },
-
-  // Research Paper (1)
-  {
-    id: "6",
-    title: "Deep Learning for Early Cancer Detection",
-    category: "AI-Driven Process Automation",
-    imageSrc: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&auto=format&fit=crop",
-    description: "Novel deep learning architecture that detects cancerous cells from biopsy images with 97% accuracy.",
-  },
-  {
-    id: "7",
     title: "AI Customer Support Bot That Handles 85% of Queries",
     category: "AI-Driven Process Automation",
     imageSrc: "https://botphonic.ai/wp-content/uploads/2025/06/Customer-Support-Botphonic.webp",
     description: "A D2C clothing startup was drowning in 400+ customer support messages per day - shipping queries, size guides, return requests. A single support agent was overwhelmed and response times hit 48 hours, killing conversions. We built an AI support system trained on their exact product catalogue, shipping policies, and FAQ database.",
   },
   {
-    id: "8",
+    id: "3",
     title: "Sales Forecasting AI - 91% Revenue Prediction Accuracy",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://www.oracle.com/a/ocom/img/rc24-a-day-in-the-life-smarter-demand-planning-with-ai-and-ml.jpg",
     description: "B2B SaaS startup missing pipeline targets every quarter. Built an XGBoost model ingesting CRM data, deal history, and market signals to predict deal close probability and timing with 91% historical accuracy.",
   },
   {
-    id: "9",
+    id: "4",
     title: "Legal Contract AI - Review in 90 Seconds, Not 3 Hours",
     category: "AI-Driven Process Automation",
     imageSrc: "https://imgproxy.divecdn.com/0zMmA5e92XS8JDbLepXA2e3F7UFUeWVCyajQq_qFqLI/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjUyMDA2MDE4LmpwZw==.webp",
@@ -91,14 +53,14 @@ export default function Portfolio() {
 
   // Startup Tech Projects (2)
   {
-    id: "10",
+    id: "5",
     title: "AI Lead Scoring Engine - Tripled Conversion Rate for Lending Startup",
     category: "AI-Driven Process Automation",
     imageSrc: "https://cdn.prod.website-files.com/660f38f06a23cf2d2fb65170/6906bf2cdff94499032f2655_6906a2919cea6427b3143c2f-1762048512667.jpeg",
     description: "FinTech lending startup calling every lead with equal priority. Built an ML scoring model analysing 40+ behavioural signals to rank leads by conversion probability, delivered as a real-time API into their CRM.",
   },
   {
-    id: "11",
+    id: "6",
     title: "WhatsApp AI Assistant - Books, Qualifies & Follows Up",
     category: "AI-Driven Process Automation",
     imageSrc: "https://s.yimg.com/ny/api/res/1.2/rsTp81K1MU9Objj.BYgzTg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02OTQ-/https://s.yimg.com/os/creatr-uploaded-images/2025-08/1b61dea0-8370-11f0-97fe-de0d6d3f8f74",
@@ -107,44 +69,44 @@ export default function Portfolio() {
 
   // Research Paper (1)
   {
-    id: "12",
+    id: "7",
     title: "Inventory Vision AI - Real-Time Stock Counting, Zero Manual Work",
     category: "AI-Driven Process Automation",
     imageSrc: "https://imagevision.ai/wp-content/uploads/2025/10/Automated-Package-Counting-Using-Vision-AI-for-High-Volume-Facilities_Website.jpg",
     description: "Retail startup counting stock manually twice daily across 3 warehouses - 6 people, 4 hrs each. YOLO v8 + OpenCV ceiling-camera system now tracks inventory in real time with 96% accuracy, eliminating all manual counting.",
   },
   {
-    id: "13",
+    id: "8",
     title: "Invoice Intelligence - Automated Data Extraction from PDFs Daily",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToJIu6fbsPhhgNdjGiV0wovsJ1nApW68WPXA&s",
     description: "Accounts team manually entering data from 500+ supplier invoices every day - 8 hours of data entry per day, 12% error rate. Built a document AI pipeline that extracts, validates, and pushes structured data to their ERP in seconds.",
   },
   {
-    id: "14",
+    id: "9",
     title: "AI Onboarding System - Personalised User Journey",
     category: "AI-Driven Process Automation",
     imageSrc: "https://epaouydin3q.exactdn.com/wp-content/uploads/2025/07/AI-Sales-Onboarding.jpeg?strip=all&lossy=1&ssl=1&fit=866,494",
     description: "SaaS startup sending the same generic onboarding email to every new user. Built an LLM-powered onboarding system that analyses each user's signup data and behaviour to send personalised, contextual emails and in-app messages at the perfect moment.",
   },
   {
-    id: "15",
+    id: "10",
     title: "Review Intelligence AI - Auto-Respond, Detect Angry Customers",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://estyn.gov.wales/app/uploads/2025/01/iStock-2163352306.jpg",
     description: "D2C brand with 200+ daily reviews across Amazon, Google, and their own site. NLP model classifies sentiment, auto-responds to positives, and flags + escalates negatives to human support within 2 minutes before the customer churns.",
   },
 
   // Startup Tech Projects (2)
   {
-    id: "16",
+    id: "11",
     title: "AI Demand Forecasting - Predicts Next 30-Day Inventory Needs",
     category: "AI-Driven Process Automation",
     imageSrc: "https://www.toolsgroup.com/wp-content/uploads/2025/03/AI-Powered-Demand-Forecasting-Transforms-New-Product-Introductions-COVER.jpg",
     description: "E-commerce startup regularly over/under-ordering stock, costing ₹2L+ monthly in waste and lost sales. Built a time-series ML model that forecasts demand per SKU for the next 30 days, accounting for seasonality, promotions, and trends.",
   },
   {
-    id: "17",
+    id: "12",
     title: "Dynamic Pricing AI - Real-Time Price Optimisation",
     category: "AI-Driven Process Automation",
     imageSrc: "https://linksture.b-cdn.net/wp-content/uploads/2025/09/real-world-examples-of-ai-dynamic-pricing.jpg",
@@ -153,44 +115,44 @@ export default function Portfolio() {
 
   // Research Paper (1)
   {
-    id: "18",
+    id: "13",
     title: "AI Business Intelligence - Automated Weekly Reports",
     category: "AI-Driven Process Automation",
     imageSrc: "https://conversight.ai/wp-content/uploads/2023/11/Updated-Resource-Covers-31-1024x536.png",
     description: "Startup founder spending 6+ hours every Monday morning pulling data and writing weekly business reports for investors and team. Built an AI pipeline that pulls live data from 8 sources, analyses trends, and writes a fully formatted investor-ready report - delivered automatically every Monday at 8AM.",
   },
   {
-    id: "19",
+    id: "14",
     title: "AI-Powered Healthcare Report System",
     category: "AI-Driven Process Automation",
     imageSrc: "https://www.miquido.com/wp-content/uploads/2024/10/header-Exploring-the%E2%80%A8different-types-of-healthcare-software-1920x1280.jpg",
     description: "Developed an AI system that analyzes medical images to detect early signs of diseases with 94% accuracy.",
   },
   {
-    id: "20",
+    id: "15",
     title: "Smart IoT Based Agriculture Monitoring",
     category: "AI-Driven Process Automation",
     imageSrc: "https://ubidots.com/blog/content/images/2021/12/iot-in-agriculture.jpg",
     description: "IoT system that monitors soil moisture, temperature, and humidity to optimize crop irrigation automatically.",
   },
   {
-    id: "21",
+    id: "16",
     title: "Secure Blockchain-Based E-Voting System",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://scwcontent.affino.com/AcuCustom/Sitename/DAM/019/Digital_voting_AdobeStock_112206242_1.jpg",
     description: "Secure and transparent voting platform using blockchain technology to prevent fraud and ensure anonymity.",
   },
 
   // Startup Tech Projects (2)
   {
-    id: "22",
+    id: "17",
     title: "EdTech Platform for Competitive Exams",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://www.digitalclassworld.com/blog/wp-content/uploads/2021/04/teach-online-classes-from-home.jpg",
     description: "Complete learning platform with live classes, mock tests, and performance analytics for competitive exam preparation.",
   },
   {
-    id: "23",
+    id: "18",
     title: "AI-Powered Hiring Recruitment SaaS",
     category: "AI-Driven Process Automation",
     imageSrc: "https://webcdn.ringover.com/img/big/recruiting%20software-7fcb6.png",
@@ -199,9 +161,9 @@ export default function Portfolio() {
 
   // Research Paper (1)
   {
-    id: "24",
+    id: "19",
     title: "Deep Learning for Early Cancer Detection",
-    category: "AI-Driven Process Automation",
+    category: "Custom Software Development",
     imageSrc: "https://junctionroadfp.com/wp-content/uploads/2023/10/shutterstock_764506135.jpg",
     description: "Novel deep learning architecture that detects cancerous cells from biopsy images with 97% accuracy.",
   },
