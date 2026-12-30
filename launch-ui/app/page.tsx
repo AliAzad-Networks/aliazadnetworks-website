@@ -7,7 +7,6 @@ import Logos from "../components/sections/shared/logos/default";
 import Process from "../components/sections/process/process/default";
 import Navbar from "../components/sections/shared/navbar/default";
 import Topbar from "@/components/sections/shared/topbar/default";
-import Price from "../components/sections/pricing/price/default";
 import Stats from "../components/sections/shared/stats/default";
 import FeedbackButton from "../components/sections/shared/feedback-button/default"
 import VideoFeature from "@/components/sections/shared/video-feature/default";
@@ -32,8 +31,9 @@ export default function Home() {
       <Logos />
       <Stats />
       <VideoFeature />
-      <Services />
       <WhoWeAre />
+      <Services />
+      
       <IndustriesServices />
       
       {/* <Process /> */}
