@@ -139,17 +139,6 @@ Result: COMPLETED - total cost $0.04, total time 2.1s
 
 Traceability isn't a nice-to-have for compliance. It's the only way to know why an agent behaved the way it did - and the only way to improve it.
 
-## Chatbot vs. Agentic Workflow: A Direct Comparison
-
-| Dimension          | Chatbot                         | Agentic Workflow                                   |
-| ------------------ | ------------------------------- | -------------------------------------------------- |
-| Interaction model  | Request–response                | Goal-pursuit loop                                  |
-| State              | Session-scoped                  | Persistent, structured (working/episodic/semantic) |
-| Action             | Suggests                        | Executes                                           |
-| Failure handling   | None (returns bad answer)       | Retry, replan, or escalate                         |
-| Success definition | Implicit (user seems satisfied) | Explicit, measurable criteria                      |
-| Oversight          | Manual review of transcripts    | Structured traces, automated verification          |
-
 ## A Concrete Migration Pattern
 
 Teams rarely rebuild from scratch. The realistic path from chatbot to agentic workflow looks like this:
