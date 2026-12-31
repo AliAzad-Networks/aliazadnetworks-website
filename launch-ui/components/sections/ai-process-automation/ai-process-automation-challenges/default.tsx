@@ -15,55 +15,55 @@ interface FaqItem {
 }
 
 export default function FaqSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const faqs: FaqItem[] = [
     {
       question: "Technology & SaaS",
       icon: Cpu,
       answer: "We build AI‑powered automation, intelligent analytics, and scalable SaaS platforms. Our solutions include custom LLM integrations (GPT‑4o, Claude, Gemini), predictive maintenance models, user behavior analytics, and AI‑driven DevOps pipelines. We help you ship faster, reduce manual ops, and deliver smarter features to your users.",
-      image: "https://codal.com/wp-content/uploads/2025/10/fc7d8f0b7acfc202ea5458601edf4aaad675291b-2356x1585-1.webp",
-      imageAlt: "Referral program illustration",
+      image: "/assets/images/services/adpa/technology.jpg",
+      imageAlt: "Technology & SaaS automation illustration",
     },
     {
       question: "Healthcare & Life Sciences",
       icon: Heart,
       answer: "We develop HIPAA‑ready AI for medical imaging analysis, patient risk prediction, drug discovery acceleration, and clinical trial optimization. Our solutions include computer‑vision diagnostics, electronic health record (EHR) mining, and real‑time patient monitoring systems that improve outcomes while reducing administrative burden.",
-      image: "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/images/ds-backgrounds/hlssm-feature.sm.png",
+      image: "/assets/images/services/adpa/healthcare.avif",
       imageAlt: "Custom software development",
     },
     {
       question: "Finance & Fintech",
       icon: TrendingUp,
       answer: "We deliver AI for fraud detection, credit scoring, algorithmic trading signals, and automated regulatory reporting. Our machine learning models process transaction streams, identify anomalies, and predict cash flow needs. We also build secure, explainable AI systems that comply with financial regulations.",
-      image: "https://codal.com/wp-content/uploads/2025/10/8bbaca35d87f34ea1798866763475a68bfe32dbb-2235x1620-1.webp",
+      image: "/assets/images/services/adpa/fintech.jpg",
       imageAlt: "Post-delivery support",
     },
     {
       question: "Retail & E-commerce",
       icon: ShoppingBag,
       answer: "We implement AI for personalised product recommendations, dynamic pricing, inventory demand forecasting, and visual search. Our solutions include customer sentiment analysis, automated returns processing, and supply chain optimisation – helping you increase conversion rates and reduce operational costs.",
-      image: "https://syndigo.com/wp-content/uploads/2020/10/Retail-E-commerce-Strategy-1.png",
+      image: "/assets/images/services/adpa/retail.png",
       imageAlt: "Academic project assistance",
     },
     {
       question: "Real Estate & Construction",
       icon: Building,
       answer: "We build AI for property valuation, predictive maintenance of buildings, construction site safety monitoring, and intelligent document extraction from blueprints and contracts. Our computer vision models detect progress and hazards on construction sites, while our NLP engines automate lease and purchase agreement reviews.",
-      image: "https://www.jobtread.com/images/who-we-serve/real-estate-investors/fig-real-estate-investors-hero-img.webp",
+      image: "/assets/images/services/adpa/estate.webp",
       imageAlt: "Academic project assistance",
     },
     {
       question: "Education & EdTech",
       icon: GraduationCap,
       answer: "We create AI for adaptive learning paths, automatic quiz generation, student dropout prediction, and plagiarism detection. Our solutions include virtual teaching assistants, real‑time performance dashboards, and content recommendation engines that personalise the learning experience for every student.",
-      image: "https://d2ms8rpfqc4h24.cloudfront.net/stock_photo_caucasian_boy_writing_in_book_while_learning_through_online_class_over_video_on_laptop_at_home_2173359509_1_ce5e5f6ff0.png",
+      image: "/assets/images/services/adpa/education.png",
       imageAlt: "Academic project assistance",
     },
   ];
 
-  const currentImage = openIndex !== null ? faqs[openIndex].image : faqs[0].image;
-  const currentImageAlt = openIndex !== null ? faqs[openIndex].imageAlt : faqs[0].imageAlt;
+  const currentImage = faqs[openIndex ?? 0].image;
+  const currentImageAlt = faqs[openIndex ?? 0].imageAlt;
 
   return (
     <Section className="py-16 md:py-24 bg-white">
@@ -88,7 +88,7 @@ export default function FaqSection() {
                   <div
                     key={index}
                     className="border-b border-border py-4 cursor-pointer group"
-                    onClick={() => setOpenIndex(isOpen ? null : index)}
+                    onClick={() => setOpenIndex(isOpen ? 0 : index)}
                   >
                     <div className="flex items-center justify-between gap-4">
                       <h3 className={cn(

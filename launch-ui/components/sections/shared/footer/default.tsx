@@ -104,7 +104,7 @@ export default function FooterSection({
       ],
     },
   ],
-  copyright = "© 2026 AliAzad Networks | All rights reserved",
+  copyright = "© 2027 AliAzad Networks | All rights reserved",
   policies = [
     { text: "Privacy Policy", href: siteConfig.page.privacy },
     { text: "Terms of Service", href: siteConfig.page.terms },

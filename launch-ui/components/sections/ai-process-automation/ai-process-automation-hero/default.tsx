@@ -42,7 +42,7 @@ export default function Hero({
       icon: <CalendarCheck className="mr-2 h-4 w-4" />,
     },
   ],
-  imageSrc = "/assets/images/AI_Avtar.avif",
+  imageSrc = "/assets/images/services/adpa/AI_Avtar.avif",
   imageAlt = "Hero illustration",
   className,
 }: HeroProps) {

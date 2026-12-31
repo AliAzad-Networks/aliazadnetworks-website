@@ -73,7 +73,7 @@ export default function Services({ className }: { className?: string }) {
       description: "From a simple workflow, to managing AI automation systems across your entire business, make it happen with intelligent systems",
       icon: Activity,
       href: siteConfig.page.AiProcessAutomation,
-      imageSrc: "/assets/images/AI.jpg",
+      imageSrc: "/assets/images/services/adpa/AI.jpg",
       imageAlt: "AI-Driven Process Automation"
     },
     {
@@ -81,7 +81,7 @@ export default function Services({ className }: { className?: string }) {
       description: "Design, develop, and optimize custom software from solution architecture to core engineering to product evolution and support.",
       icon: Code,
       href: siteConfig.page.CustomSoftwareDevelopment,
-      imageSrc: "/assets/images/CSD.webp",
+      imageSrc: "/assets/images/services/csd/CSD.webp",
       imageAlt: "Custom Software Development"
     },
     {
@@ -89,7 +89,7 @@ export default function Services({ className }: { className?: string }) {
       description: "A complete, end-to-end upgrade of how your business runs - replacing outdated manual systems with intelligent, automated infrastructure",
       icon: TrendingUp,
       href: siteConfig.page.DigitalTransformation,
-      imageSrc: "/assets/images/SDT.webp",
+      imageSrc: "/assets/images/services/sdt/SDT.webp",
       imageAlt: "Scalable Digital Transformation"
     }
   ];

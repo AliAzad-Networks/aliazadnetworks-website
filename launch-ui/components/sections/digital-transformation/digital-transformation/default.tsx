@@ -42,7 +42,7 @@ export default function Hero({
       icon: <CalendarCheck className="mr-2 h-4 w-4" />,
     },
   ],
-  imageSrc = "/assets/images/SDT_Avtar.webp",
+  imageSrc = "/assets/images/services/sdt/SDT_Avtar.webp",
   imageAlt = "Hero illustration",
   className,
 }: HeroProps) {

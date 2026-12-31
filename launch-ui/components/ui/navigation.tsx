@@ -164,8 +164,8 @@ export default function Navigation({
       description: "Stay informed on threats, innovations, and best practices.",
     },
     {
-      title: "View All insights →",
-      href: "/insights",
+      title: "Our Process",
+      href: "/process",
       description: "Browse all expert content in one convenient location",
     },
   ],

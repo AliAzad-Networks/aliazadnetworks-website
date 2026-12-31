@@ -42,7 +42,7 @@ export default function FeatureCards({ className }: FeatureCardsProps) {
           {/* Left Side - Image */}
           <div className="flex-1 flex justify-center">
             <img
-              src="https://images.financialexpressdigital.com/2025/06/AI-in-laptop.jpg?w=1200"
+              src="/assets/images/services/adpa/laptop.webp"
               alt="Dashboard preview"
               className="max-w-2xl w-full h-auto rounded-2xl shadow-md"
               loading="lazy"
