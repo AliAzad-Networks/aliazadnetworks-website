@@ -96,7 +96,7 @@ export default function ContactHero({ className }: { className?: string }) {
             </h1>
 
             {/* Description */}
-            <p className="text-black text-lg mb-8 max-w-md mx-auto lg:mx-0">
+            <p className="text-black text-sm md:text-base mb-8 max-w-md mx-auto lg:mx-0">
               Tell us what you want to automate or build. A solution engineer will reply within one buisness day with next steps
             </p>
 

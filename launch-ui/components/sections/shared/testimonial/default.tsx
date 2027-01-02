@@ -70,7 +70,7 @@ export default function TestimonialsGrid() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-10 text-center md:text-left">
-          <h2 className="text-4xl text-neutral-800 dark:text-neutral-100">
+          <h2 className="text-3xl md:text-4xl text-neutral-800 dark:text-neutral-100">
             Our Testimonials
           </h2>
           <p className="text-sm md:text-base max-w-6xl mt-2 mx-auto md:mx-0">
@@ -137,7 +137,7 @@ export default function TestimonialsGrid() {
         </div>
 
         {/* Optional "See all" link – adjust href as needed */}
-        <div className="flex justify-center md:justify-end mt-8">
+        {/* <div className="flex justify-center md:justify-end mt-8">
           <a
             href="/testimonials"
             className="text-primary dark:text-indigo-400 hover:underline flex items-center gap-1"
@@ -157,7 +157,7 @@ export default function TestimonialsGrid() {
               <path d="M5 12h14M12 5l7 7-7 7" />
             </svg>
           </a>
-        </div>
+        </div> */}
 
         {/* Video Modal */}
         {activeVideo && (
