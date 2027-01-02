@@ -53,3 +53,216 @@ goal:
   timeout: "4h"
   max_cost_per_run: "$0.35"
 ```
+
+Without this layer, an agent has no definition of "done" - and a model with no finish line will keep spending tokens chasing one.
+
+### Layer 2: Perception
+
+Perception is how the agent observes the world. It is not just "read the input." It is **structured, filtered, and permission-aware observation**.
+
+A production perception layer handles:
+
+- **Input normalisation** - turning emails, tickets, PDFs, and API responses into a consistent schema
+- **Context selection** - retrieving only the data relevant to the current goal, not the whole database
+- **Permission scoping** - refusing to read fields the agent is not authorised for
+- **Freshness guarantees** - marking stale data so the agent doesn't act on outdated facts
+
+```python
+def perceive(goal, source):
+    raw = source.fetch(goal.entity_id)
+    cleaned = normalise(raw)
+    scoped = filter_by_permissions(cleaned, goal.agent_role)
+    return annotate_freshness(scoped)
+```
+
+The failure mode here is subtle: an agent that reads everything is both a security risk and a cost problem. Perception must be **narrow by design**.
+
+### Layer 3: Reasoning
+
+Reasoning is where the model plans. In production, reasoning is not a single prompt - it is a **bounded loop** with explicit checkpoints.
+
+A robust reasoning layer:
+
+- Breaks the goal into ordered sub-tasks
+- Selects tools for each sub-task
+- Evaluates intermediate results before proceeding
+- Re-plans when a step fails, up to a retry limit
+- Records every decision for audit
+
+```python
+def reason(goal, context, tools, max_steps=8):
+    plan = model.plan(goal, context, tools)
+    for step in plan.steps[:max_steps]:
+        result = execute(step, tools)
+        if not result.ok:
+            plan = model.replan(goal, context, result.error)
+            continue
+        context = update_context(context, result)
+    return context
+```
+
+The key discipline: **reasoning must be interruptible**. If cost, time, or confidence thresholds break, the loop stops and escalates - it does not "try harder."
+
+### Layer 4: Action
+
+Action is where the agent changes the world. This is the layer most demos skip, and the layer most incidents come from.
+
+Every action should be classified by **blast radius**:
+
+| Action type | Example | Guardrail |
+| --- | --- | --- |
+| Read-only | Fetch order status | None beyond permissions |
+| Reversible | Send a draft email | Human approval optional |
+| State-changing | Issue a refund | Human approval required above threshold |
+| Irreversible | Delete a record | Human approval always |
+
+```python
+ACTION_POLICY = {
+    "read_order": {"approval": "none"},
+    "send_draft_email": {"approval": "optional"},
+    "issue_refund": {"approval": "required_if_amount_gt": 500},
+    "delete_account": {"approval": "always"},
+}
+
+def act(action, payload):
+    policy = ACTION_POLICY[action]
+    if policy["approval"] == "always":
+        return request_human_approval(action, payload)
+    if policy.get("approval") == "required_if_amount_gt":
+        if payload["amount"] > policy["approval"]:
+            return request_human_approval(action, payload)
+    return execute(action, payload)
+```
+
+The rule: **the agent proposes, the policy disposes**. Autonomy is a property of the action, not of the agent.
+
+### Layer 5: Memory
+
+Memory is what separates a system from a stateless assistant. But memory in production is not "store everything" - it is **tiered and governed**.
+
+A practical memory architecture has three tiers:
+
+- **Working memory** - the current task context, discarded when the goal completes
+- **Episodic memory** - what happened in past runs, used for learning and audit
+- **Semantic memory** - durable facts about the customer, product, or domain
+
+```python
+class Memory:
+    def __init__(self, run_id):
+        self.working = {}
+        self.episodic = EpisodicStore(run_id)
+        self.semantic = SemanticStore()
+
+    def remember(self, key, value, tier="working"):
+        if tier == "working":
+            self.working[key] = value
+        elif tier == "episodic":
+            self.episodic.append(key, value)
+        else:
+            self.semantic.upsert(key, value)
+```
+
+The governance rule: **working memory is free, semantic memory is audited**. Anything that persists beyond a run must be traceable to a decision and a permission.
+
+### Layer 6: Evaluation
+
+Evaluation is the layer that tells you whether the agent is actually working - not just running. In production, evaluation is **continuous and multi-dimensional**.
+
+A serious evaluation layer measures:
+
+- **Task success rate** - did the goal complete?
+- **Escalation rate** - how often did a human have to intervene?
+- **Cost per successful task** - not cost per run
+- **Latency distribution** - p50, p95, p99
+- **Safety incidents** - policy violations, unauthorised actions
+
+```python
+def evaluate(run):
+    return {
+        "success": run.goal_achieved,
+        "escalated": run.escalated,
+        "cost_per_success": run.total_cost / max(run.successes, 1),
+        "p95_latency_ms": percentile(run.latencies, 95),
+        "policy_violations": run.violations,
+    }
+```
+
+The insight most teams miss: **cost per successful task** is the only cost metric that matters. A cheap agent that fails is expensive.
+
+### Layer 7: Governance
+
+Governance is the outermost layer - the one that makes the whole system auditable, compliant, and trustworthy.
+
+It includes:
+
+- **Audit logging** - every perception, decision, and action, with timestamps and actor IDs
+- **Access control** - which agents can touch which data and systems
+- **Human-in-the-loop gates** - defined escalation paths and approval thresholds
+- **Kill switches** - the ability to halt an agent instantly, per-tenant or globally
+- **Data retention policy** - what is kept, for how long, and under what legal basis
+
+```yaml
+governance:
+  audit:
+    log_perception: true
+    log_reasoning: true
+    log_actions: true
+    retention_days: 365
+  access:
+    agent_role: "support_tier1"
+    allowed_systems: ["crm", "ticketing", "email"]
+  escalation:
+    human_queue: "tier2_support"
+    sla_minutes: 30
+  kill_switch:
+    scope: "per_tenant"
+    enabled: true
+```
+
+Governance is not a feature you add at the end. It is the **contract** between the agent and the business - and it must be written before the first action is executed.
+
+## How the Layers Fit Together
+
+The seven layers are not a sequence - they are a **stack that runs in a loop**:
+
+```text
+Goal → Perception → Reasoning → Action → Memory → Evaluation → Governance
+  ↑                                                              ↓
+  └──────────────────── feedback & re-planning ─────────────────┘
+```
+
+Each layer constrains the next. Perception narrows what reasoning can consider. Reasoning narrows what action can execute. Action is gated by governance. Evaluation feeds back into the next run's goal and policy.
+
+This is why "just use a better model" does not fix a broken agent. The model lives in Layer 3. The other six layers are what make it safe to deploy.
+
+## Common Architecture Mistakes
+
+Most production failures trace back to the same five mistakes:
+
+1. **No bounded goal** - the agent keeps running because nothing tells it to stop
+2. **Over-broad perception** - the agent reads data it should not, and costs balloon
+3. **Action without policy** - the agent can change state with no approval gate
+4. **Memory without governance** - sensitive data persists with no retention policy
+5. **No kill switch** - when something goes wrong, there is no way to stop it
+
+Each of these is a missing layer, not a missing prompt.
+
+## The Trade-off That Defines Enterprise Agents
+
+Every architecture decision in agentic AI comes back to one trade-off:
+
+> **Autonomy vs. accountability.**
+
+More autonomy means more useful work, but more risk. More accountability means more safety, but more human involvement.
+
+The best enterprise agents do not pick a side. They **make the trade-off explicit per action** - and they make it configurable by the business, not hard-coded by the engineer.
+
+That is the difference between an agent that demos well and an agent that ships.
+
+## Conclusion
+
+Enterprise AI agents are not a model problem. They are a systems problem.
+
+The teams that ship them are not the ones with the best prompts. They are the ones that build the seven layers - goal, perception, reasoning, action, memory, evaluation, and governance - and treat each one as a first-class engineering concern.
+
+If you are building an agent for a real workflow, start with the layers, not the model. The model will change. The architecture is what survives.

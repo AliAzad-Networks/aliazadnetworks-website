@@ -189,9 +189,7 @@ export default function TermsAndConditionsPage() {
               taxes, levies, and duties. Invoices shall be payable within the
               period specified in the Agreement. Late payments may be subject to
               interest charges as permitted by applicable law. AliAzad Networks
-              reserves the right to suspend Services for non-payment. All fees
-              are non-refundable unless otherwise expressly provided in the
-              Agreement.
+              reserves the right to suspend Services for non-payment.
             </p>
           </section>
 

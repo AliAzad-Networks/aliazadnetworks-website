@@ -11,7 +11,7 @@ export default function HorizontalStepper({ className }: { className?: string })
     { number: 1, title: "Share Your Requirements", description: "Tell us what you want to build.", icon: FileEdit, active: true, completed: true },
     { number: 2, title: "Strategy Call & Project Plan", description: "Discuss your idea with our experts.", icon: Headset, active: true, completed: true },
     { number: 3, title: "Development & Progress Updates", description: "We build while keeping you involved.", icon: Laptop, active: true, completed: true },
-    { number: 4, title: "Final Delivery & Support", description: "Get complete source code, plus 30 days of free support.", icon: Check, active: true, completed: true },
+    { number: 4, title: "Final Delivery & Support", description: "Get complete source code.", icon: Check, active: true, completed: true },
   ];
    
 
