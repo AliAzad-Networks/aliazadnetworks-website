@@ -81,9 +81,9 @@ export default function VideoFeature({
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* ---------- Left column: title + text + CTAs ---------- */}
           <div className="text-center lg:text-left">
-            <h2 className="text-xl md:text-2xl lg:text-4xl mb-5 text-foreground">
+            <h1 className="text-2xl md:text-3xl lg:text-4xl mb-5 text-foreground text-md">
               {title}
-            </h2>
+            </h1>
             <p className="text-sm md:text-base mb-6 text-foreground max-w-xl">
               {description}
             </p>
