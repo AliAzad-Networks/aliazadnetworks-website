@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { Search, User, ChevronDown, X, LogIn, KeyRound, UserPlus } from "lucide-react";
+import { Search, User, ChevronDown, LogIn, KeyRound, UserPlus } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
@@ -28,8 +28,6 @@ const AUTH_LINKS = [
 /* ------------------------------------------------------------------ */
 
 export default function Topbar({ className }: { className?: string }) {
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [query, setQuery] = useState("");
   const [loginOpen, setLoginOpen] = useState(false);
   const loginRef = useRef<HTMLDivElement>(null);
 
@@ -53,12 +51,6 @@ export default function Topbar({ className }: { className?: string }) {
       document.removeEventListener("keydown", handleEscape);
     };
   }, [loginOpen]);
-
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!query.trim()) return;
-    window.location.href = `/search?q=${encodeURIComponent(query.trim())}`;
-  };
 
   return (
     <div
@@ -94,11 +86,11 @@ export default function Topbar({ className }: { className?: string }) {
           {/* -------------------- Search toggle -------------------- */}
           <button
             type="button"
-            onClick={() => setSearchOpen((v) => !v)}
             aria-label="Search"
-            className="flex items-center justify-center text-slate-300 hover:text-white transition-colors"
+            aria-disabled="true"
+            className="flex items-center justify-center text-slate-300 cursor-default"
           >
-            {searchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
+            <Search className="h-4 w-4" />
           </button>
 
           {/* -------------------- Client Login dropdown -------------------- */}
@@ -160,7 +152,7 @@ export default function Topbar({ className }: { className?: string }) {
         </div>
 
         {/* -------------------- Search panel -------------------- */}
-        {searchOpen && (
+        {/* {searchOpen && (
           <div className="border-t border-slate-800 py-3">
             <form onSubmit={handleSearch} className="relative">
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
@@ -174,7 +166,7 @@ export default function Topbar({ className }: { className?: string }) {
               />
             </form>
           </div>
-        )}
+        )} */}
       </div>
     </div>
   );
