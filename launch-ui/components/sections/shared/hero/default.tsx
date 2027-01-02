@@ -75,7 +75,7 @@ export default function Hero({
             </span>
           </h1>
 
-          <p className="text-sm animate-appear text-black relative z-10 max-w-6xl text-balance opacity-0 delay-100 sm:text-base md:text-xl">
+          <p className="text-sm sm:text-base md:text-xl animate-appear text-black relative z-10 max-w-6xl text-balance opacity-0 delay-100">
   AliAzad Networks<sup>TM</sup> helps companies modernize technology and transform experiences so they stay ahead in a fast changing world.
 </p>
           

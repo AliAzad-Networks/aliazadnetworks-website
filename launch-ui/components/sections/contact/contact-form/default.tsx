@@ -97,7 +97,7 @@ export default function ContactHero({ className }: { className?: string }) {
 
             {/* Description */}
             <p className="text-black text-lg mb-8 max-w-md mx-auto lg:mx-0">
-              Let our design team craft a website that elevates your brand. Book a free session today.
+              Tell us what you want to automate or build. A solution engineer will reply within one buisness day with next steps
             </p>
 
             {/* Contact info */}

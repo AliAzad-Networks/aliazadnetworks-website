@@ -85,7 +85,7 @@ export default function SocialProofFullWidth() {
           <h2 className="text-2xl md:text-3xl font-medium mb-6 text-md font-bold text-white">
             Certified 100+ Startup India Recognised
           </h2>
-          <p className="text-white sm:mx-auto text-sm">
+          <p className="text-white text-sm md:text-base">
             Bringing together the best of our partner network to create competitive advantage for your business.
           </p>
           </div>

@@ -100,7 +100,7 @@ export default function Services({ className }: { className?: string }) {
         {/* Header */}
         <div className="mb-12 sm:mb-16">
           <h2 className="text-3xl md:text-4xl font-md mb-4 text-foreground leading-tight">Get started with AliAzad Networks</h2>
-          <p className="text-black mx-auto">
+          <p className="text-black mx-auto text-sm md:text-base">
             Strategic Solutions to Scale Your Business for the Future.
           </p>
         </div>

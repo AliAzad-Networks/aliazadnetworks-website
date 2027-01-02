@@ -7,7 +7,7 @@ import Cta from "@/components/sections/shared/cta/default";
 
 export const metadata = {
   title: "Contact Us | AliAzad Networks",
-  description: "Get in touch with AliAzad Networks. Let our design team craft a website that elevates your brand. Book a free session today.",
+  description: "Get in touch with AliAzad Networks. Tell us what you want to automate or build. A solution engineer will reply within one buisness day with next steps",
 };
 
 export default function ContactPage() {

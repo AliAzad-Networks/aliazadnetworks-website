@@ -42,7 +42,7 @@ export default function FeatureCards({ className }: { className?: string }) {
           <h1 className="text-3xl md:text-4xl text-foreground">
             Who we are
           </h1>
-          <p className="text-foreground text-sm md:text-md max-w-5xl">
+          <p className="text-foreground text-sm md:text-base max-w-5xl">
             We are a team of passionate developers, designers, and strategists dedicated to creating innovative solutions.
           </p>
         </div>
@@ -63,7 +63,7 @@ export default function FeatureCards({ className }: { className?: string }) {
               <h3 className="text-md md:text-xl font-semibold text-foreground mt-4">
                 {feature.title}
               </h3>
-              <p className="text-base md:text-md mt-1">
+              <p className="text-sm md:text-base mt-1">
                 {feature.description}
               </p>
               <Link
