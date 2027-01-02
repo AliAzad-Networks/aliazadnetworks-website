@@ -246,7 +246,7 @@ export default function Navbar({
                                     <a
                                       key={link.href}
                                       href={link.href}
-                                      className="block rounded-md py-2 text-sm text-muted-foreground transition-colors hover:text-primary"
+                                      className="block rounded-md py-2 text-xs text-muted-foreground transition-colors hover:text-primary"
                                     >
                                       {link.text}
                                     </a>
