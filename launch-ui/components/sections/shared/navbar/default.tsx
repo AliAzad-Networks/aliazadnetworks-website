@@ -222,7 +222,7 @@ export default function Navbar({
                               type="button"
                               onClick={() => toggleGroup(group.label)}
                               aria-expanded={isOpen}
-                              className="flex w-full items-center justify-between rounded-md py-3 text-left text-base font-medium text-foreground transition-colors hover:text-primary"
+                              className="flex w-full items-center justify-between rounded-md py-2.5 text-left text-sm font-medium text-foreground transition-colors hover:text-primary"
                             >
                               {group.label}
                               <ChevronDown
@@ -265,7 +265,7 @@ export default function Navbar({
                         <a
                           key={link.href}
                           href={link.href}
-                          className="block rounded-md py-3 text-base font-medium text-foreground transition-colors hover:text-primary"
+                          className="block rounded-md py-2.5 text-sm font-medium text-foreground transition-colors hover:text-primary"
                         >
                           {link.text}
                         </a>
